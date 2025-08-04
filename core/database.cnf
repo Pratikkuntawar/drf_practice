@@ -1,0 +1,5 @@
+[client]
+database="book"
+user="root"
+password=Shreemataji@123
+default-character-set = utf8mb4
